@@ -1,0 +1,18 @@
+# Raw 17.5 GB Kaggle / Zenodo dataset (do not push raw archives)
+Week7/kaggle/
+*.zip
+
+# Reference PDFs
+*.pdf
+
+# Per-run raw training logs (summaries & metrics CSVs are tracked)
+**/outputs/logs/
+**/logs/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/

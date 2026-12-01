@@ -1,0 +1,7 @@
+model,acc,macro_f1,weighted_f1,worst_class_recall,class0_recall,time_s
+MLP_32_ovr_balanced,0.1547,0.1168,0.1321,0.0,0.1173,28.73
+MLP_128_ovr_balanced,0.2263,0.1609,0.228,0.0,0.2836,26.34
+MLP_32_ce_standard,0.3177,0.1344,0.273,0.0,0.63,6.01
+MLP_128_ce_weighted,0.2703,0.1734,0.2717,0.0,0.4018,8.79
+MLP_256_ce_weighted,0.2847,0.1864,0.2842,0.0,0.4364,10.37
+HistGradientBoosting,0.5217,0.3409,0.5147,0.0,0.8527,36.34

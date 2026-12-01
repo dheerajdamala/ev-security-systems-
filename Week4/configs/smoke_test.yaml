@@ -1,0 +1,67 @@
+experiment:
+  name: "smoke_test"
+  seed: 42
+  num_clients: 5
+  num_classes: 3          # misbehavior classes 1..C (plus class 0 normal = 4 total)
+  num_rounds: 3
+  local_epochs: 2
+  batch_size: 32
+  lr: 0.005
+  device: "cpu"
+
+data:
+  source: "synthetic_veremi_schema"   # "veremi_csv" or "synthetic_veremi_schema"
+  veremi_path: null
+  num_vehicles: 300
+  samples_per_vehicle: 25
+  dirichlet_alpha: 0.5
+  train_ratio: 0.6
+  dref_ratio: 0.2
+  test_ratio: 0.2
+
+physical_evidence:
+  comm_radius: 300.0
+  v_max: 40.0
+  a_max: 10.0
+  dt_min: 0.05
+  tau_pv: 5.0
+  tau_va: 3.0
+  tau_cross: 8.0
+  sigma_gps: 1.5
+  sigma_phys: 1.5
+  quorum_q: 2
+  refresh_period_W: 2
+  refresh_fraction_rho: 0.25
+  p_phys: 0.01
+  f_ref: 0.01
+
+trust:
+  delta: 0.05
+  gamma_c: 0.15
+  tau_ret: 0.02
+  eps_update: 1.0e-6
+  support_gate_mode: "smoke_override"  # "strict_hoeffding" or "smoke_override"
+  min_support_floor: 5
+  backbone_agg: "uniform_clipped"      # "uniform_clipped", "coord_median", "min_alpha"
+  norm_clip_tau: 1.0
+  rollback_zeta: 0.05
+  aggregator: "class_conditioned"      # "fedavg", "global_rep", "class_conditioned"
+  global_rep_lambda: 0.8
+
+attack:
+  scenario: "NONE"                     # NONE, S1..S7
+  threat_level: "L2"
+  malicious_fraction: 0.2
+  ref_malicious_fraction: 0.0
+  target_classes: [1, 2]
+  activation_round: 1
+  poison_scale: 1.0
+  trust_farming:
+    num_groups_M: 2
+    rotation_period_m: 1
+  tf_support:
+    max_stealth_shift: 0.05
+  evidence_manipulation:
+    label_noise_eps: 0.10
+    leak_fraction: 0.0
+
