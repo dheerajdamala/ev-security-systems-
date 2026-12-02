@@ -19,3 +19,4 @@ Source output: [week8_ablations.csv](file:///E:/final/Week8/outputs/metrics/week
 2. **Negative-Delta Gate (`ablate_no_neg_gate`):** Setting `neg_tol=1.0` on `S2_BLINDING` increases target-head malicious weight leakage from `0.4994` to **`0.5597`** while reducing honest acceptance (`0.3320` vs `0.3733`).
 3. **Physical RSU Quorum (`ablate_quorum_q1`):** Under `S6_COMBINED` (`ref_malicious_fraction=0.2`), setting `quorum_q=1` still produces `hon=0.0000` and `tgt_mal=0.0000` (falling back to the majority class-0 prior at `acc=0.2822`).
 4. **Evidence Refresh (`ablate_refresh_W999`):** Disabling periodic refresh (`W=999`) on `S3_TF_REPUTATION` yields `tgt_mal=0.3333` and `hon=0.4088` across 3 seeds.
+

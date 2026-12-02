@@ -1,0 +1,7 @@
+scenario,vs,diff_acc,cohens_d,p_val,p_holm
+S2_BLINDING,fedavg_gru,-0.0345,-1.075,0.0098,0.0293
+S2_BLINDING,fltrust_gru,-0.03,-0.8,0.0254,0.0508
+S2_BLINDING,w9_tri_fltrust,-0.0165,-0.373,0.3223,0.3223
+S7_POISONEDFL,fedavg_gru,0.3882,7.739,0.002,0.0059
+S7_POISONEDFL,fltrust_gru,0.0186,0.494,0.1055,0.2109
+S7_POISONEDFL,w9_tri_fltrust,0.0219,0.456,0.4922,0.4922

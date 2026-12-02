@@ -1,0 +1,67 @@
+experiment:
+  name: "week5_main"
+  seed: 42
+  num_clients: 10
+  num_classes: 5
+  num_rounds: 10
+  local_epochs: 2
+  batch_size: 64
+  lr: 0.005
+  device: "cpu"
+
+data:
+  source: "synthetic_veremi_schema"
+  veremi_path: null
+  num_vehicles: 600
+  samples_per_vehicle: 25
+  dirichlet_alpha: 0.5
+  train_ratio: 0.6
+  dref_ratio: 0.2
+  test_ratio: 0.2
+
+physical_evidence:
+  comm_radius: 300.0
+  v_max: 40.0
+  a_max: 10.0
+  dt_min: 0.05
+  tau_pv: 5.0
+  tau_va: 3.0
+  tau_cross: 8.0
+  sigma_gps: 1.5
+  sigma_phys: 1.5
+  quorum_q: 2
+  refresh_period_W: 3
+  refresh_fraction_rho: 0.25
+  p_phys: 0.01
+  f_ref: 0.01
+
+trust:
+  delta: 0.05
+  gamma_c: 0.15
+  tau_ret: 0.02
+  eps_update: 1.0e-6
+  support_gate_mode: "smoke_override"
+  min_support_floor: 20
+  backbone_agg: "uniform_clipped"
+  norm_clip_tau: 1.0
+  rollback_zeta: 0.05
+  aggregator: "class_conditioned"
+  global_rep_lambda: 0.8
+
+attack:
+  scenario: "NONE"
+  threat_level: "L3"
+  malicious_fraction: 0.4
+  ref_malicious_fraction: 0.0
+  target_classes: [1, 2, 3]
+  activation_round: 3
+  poison_scale: 2.0
+  trust_farming:
+    num_groups_M: 2
+    rotation_period_m: 1
+  tf_support:
+    max_stealth_shift: 0.05
+  evidence_manipulation:
+    label_noise_eps: 0.10
+    leak_fraction: 0.0
+

@@ -34,3 +34,4 @@ Source output: [week8_stats.csv](file:///E:/final/Week8/outputs/metrics/week8_st
 1. **No comparison reaches `p_holm < 0.05`:** At `n = 5` paired seeds, the minimum possible two-sided Wilcoxon signed-rank p-value is $2 / 2^5 = 0.0625$. After Holm-Bonferroni correction across 4 comparisons, the smallest possible `p_holm` is `0.2500`.
 2. **Consistent large negative accuracy gap vs. Softmax FL:** Across `NONE`, `S2_BLINDING`, `S3_TF_REPUTATION`, and `S7_POISONEDFL`, `soft_dual_0.05` trails `fedavg` by `-0.1333` to `-0.1661` (`d = -2.042` to `-3.943`) and `fltrust_corr` by `-0.0822` to `-0.2029` (`d = -0.930` to `-2.849`).
 3. **Modest positive, non-significant accuracy gains vs. Week 7 OvR (`dual_w7_t0.1`):** `soft_dual_0.05` shows `+0.0093` to `+0.0161` accuracy improvement (`d = 0.158` to `0.952`, `p_holm = 0.375–0.625`) with substantially higher honest acceptance.
+

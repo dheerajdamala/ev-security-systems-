@@ -23,3 +23,4 @@ Result: **16 passed in 7.98s** (`0` failed, `0` skipped).
 - **Real observed BSM data:** VeReMi-Extension `.csv.gz` rows (`real_veremi_15k.csv.gz`, `real_veremi_working.csv.gz`), 20 classes (`0–19`), sender-disjoint splits.
 - **Derived features:** Kinematic residuals (`dt`, `dp`, `dv`, `e_pv`, `e_va`, `spd_obs`, `acc_obs`, `hed_rate`) and `log1p+clip` transforms.
 - **Simulated components:** Physical RSU evidence (`trust_framework.py`), D_ref label noise (`ref_malicious_fraction=0.2` in `S6_COMBINED`), and adversarial client updates (`S2_BLINDING`, `S3_TF_REPUTATION`, `S6_COMBINED`, `S7_POISONEDFL`).
+

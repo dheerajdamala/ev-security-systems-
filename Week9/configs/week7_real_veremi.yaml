@@ -1,0 +1,69 @@
+experiment:
+  name: "week7_real_veremi"
+  seed: 42
+  num_clients: 10
+  num_classes: 19
+  num_rounds: 8
+  local_epochs: 2
+  batch_size: 256
+  lr: 0.008
+  device: "cpu"
+
+data:
+  source: "veremi_csv"
+  veremi_path: "E:\\final\\Week7\\outputs\\metrics\\real_veremi_working.csv.gz"
+  num_vehicles: 0
+  samples_per_vehicle: 0
+  dirichlet_alpha: 0.5
+  train_ratio: 0.6
+  dref_ratio: 0.2
+  test_ratio: 0.2
+
+physical_evidence:
+  comm_radius: 600.0
+  v_max: 45.0
+  a_max: 12.0
+  dt_min: 0.05
+  tau_pv: 8.0
+  tau_va: 4.0
+  tau_cross: 10.0
+  sigma_gps: 5.0
+  sigma_phys: 2.0
+  quorum_q: 2
+  refresh_period_W: 3
+  refresh_fraction_rho: 0.25
+  p_phys: 0.01
+  f_ref: 0.01
+
+trust:
+  delta: 0.05
+  gamma_c: 0.15
+  tau_ret: 0.02
+  tau_conf: 0.1
+  eps_update: 1.0e-6
+  support_gate_mode: "smoke_override"
+  min_support_floor: 20
+  backbone_agg: "coord_median"
+  norm_clip_tau: 1.0
+  rollback_zeta: 0.05
+  aggregator: "class_conditioned"
+  trust_mode: "confidence_calibrated"
+  global_rep_lambda: 0.8
+
+attack:
+  scenario: "NONE"
+  threat_level: "L3"
+  malicious_fraction: 0.4
+  ref_malicious_fraction: 0.0
+  target_classes: [1, 2, 5, 13, 16]
+  activation_round: 2
+  poison_scale: 2.0
+  trust_farming:
+    num_groups_M: 2
+    rotation_period_m: 1
+  tf_support:
+    max_stealth_shift: 0.05
+  evidence_manipulation:
+    label_noise_eps: 0.10
+    leak_fraction: 0.0
+

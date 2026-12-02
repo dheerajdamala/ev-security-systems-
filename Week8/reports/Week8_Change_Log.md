@@ -12,3 +12,4 @@ All modifications were performed strictly inside `E:\final\Week8\`. Weeks 4–7 
 | 6 | [phase3_and_phase4.py](file:///E:/final/Week8/src/experiments/phase3_and_phase4.py) | Created Phase 3 centralized upper-bound and Phase 4 FedAvg non-IID round-by-round diagnostic script. | Establish centralized ceiling and FedAvg gradient cancellation. |
 | 7 | [phase5_model_recovery.py](file:///E:/final/Week8/src/experiments/phase5_model_recovery.py) | Created Phase 5 model recovery script (capacity, `log_clip_kinematics`, `pos_weight`, `W=5` temporal windows). | Identify minimum viable preprocessing/architecture for 20-class V2X recovery. |
 | 8 | [run_week8_pareto_and_stats.py](file:///E:/final/Week8/src/experiments/run_week8_pareto_and_stats.py) | Created Phase 6–8 runner (`175` Pareto runs + `12` ablations + Wilcoxon/Holm stats + Pareto plot). | Quantify security–utility Pareto frontier and statistical significance. |
+

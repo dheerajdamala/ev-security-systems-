@@ -1,0 +1,6 @@
+model,arch,lam_ovr,class_weighted,acc,macro_f1,weighted_f1,worst_class_recall,nonzero_attack_classes,train_time_s
+cent_mlp_sm_only,mlp,0.0,False,0.5419,0.4269,0.5562,0.1753,19,6.77
+cent_mlp_hybrid,mlp,0.5,False,0.5523,0.4239,0.5625,0.1882,19,16.66
+cent_mlp_hybrid_cw,mlp,0.5,True,0.5409,0.4122,0.5463,0.1735,19,17.38
+cent_cnn_hybrid,cnn,0.5,False,0.5136,0.344,0.5201,0.086,19,26.87
+cent_gru_hybrid,gru,0.5,False,0.6564,0.5203,0.6604,0.2473,19,30.82

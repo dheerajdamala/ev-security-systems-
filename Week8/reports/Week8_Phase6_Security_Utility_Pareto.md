@@ -58,3 +58,4 @@ Pareto plot: [security_utility_pareto.png](file:///E:/final/Week8/outputs/plots/
    - On `S7_POISONEDFL`, `soft_dual_0.05` achieves `tgt_mal_w = 0.0000` and the highest OvR accuracy (`0.1397`).
    - However, on `S2_BLINDING` and `S3_TF_REPUTATION`, relaxing the negative gate (`neg_tol=0.05`) re-admits target-head malicious weight (`0.4994` and `0.5970`), whereas `dual_t0.0` holds `S2_BLINDING` to `0.0000` and `dual_w7_t0.1` holds `S3_TF_REPUTATION` to `0.0000`.
 3. **Worst-class recall remains `0.0000` in 8-round single-frame FL:** Unlike Phase 5 centralized `W=5` temporal models (`worst_class_recall = 0.0323`, `19/19` nonzero attack classes), single-frame 8-round FL cannot yet separate the hardest attack classes.
+

@@ -8,3 +8,4 @@ Isolated Week 8 workspace under `E:\final\Week8\` (Weeks 4–7 preserved untouch
 - `tests/` — `test_week4.py` (`16/16` passing).
 - `outputs/` — Diagnostics, centralized/FL metrics, Pareto CSVs (`week8_pareto_summary.csv`, `week8_stats.csv`, `week8_ablations.csv`), and plots.
 - `reports/` — Full Phase 1–8 reports, hypothesis reassessment, reproducibility audit, change log, and [Week8_Progress_Report.md](file:///E:/final/Week8/reports/Week8_Progress_Report.md).
+
